@@ -13,6 +13,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// https://fakestoreapi.com/products
+
 export default function Home() {
   return (
     <>
