@@ -15,6 +15,80 @@ const geistMono = Geist_Mono({
 
 // https://fakestoreapi.com/products
 
+// api type
+
+// id: number;
+// title: string;
+// price: number;
+// description: string;
+// category: string;
+// image: string;
+// rating: FakeStoreRating;s
+
+// 1. /products page
+
+// Fetch data from https://fakestoreapi.com/products using React Query.
+
+// Display products in a simple grid layout.
+
+// Add a Sort button that toggles between:
+
+// “Price: Low → High”
+
+// “Price: High → Low”
+
+// Sorting can be done client-side on the already-fetched data.
+
+// Each product card must show at least:
+
+// Product title
+
+// Price
+
+// Category
+
+// (optional) product image
+
+// Clicking on a product navigates to its details page.
+
+// 2. /products/[id] page
+
+// Fetch the product details from:
+// https://fakestoreapi.com/products/{id}
+
+// Display:
+
+// Title
+
+// Price
+
+// Category
+
+// Description
+
+// (optional) image
+
+// Include a simple “Back to Products” link.
+
+// 3. Loading & Error states
+
+// Show a loading indicator while data is being fetched.
+
+// Handle and display fetch errors gracefully.
+
+// 4. Styling
+
+// Use Sass Modules for styling.
+// Keep it clean, minimal, and responsive.
+
+// 5. (Bonus)
+
+// If you finish early, you may:
+
+// Add a light/dark mode toggle using Zustand.
+
+// Or display product rating (rating.rate, rating.count).
+
 export default function Home() {
   return (
     <>
